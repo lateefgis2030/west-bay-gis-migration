@@ -1,5 +1,7 @@
 # West Bay GIS asset migration
 
+![West Bay GIS Infrastructure Data Migration Map](West_Bay_GIS_Migration.png)
+
 **Mohammed Abdul Lateef** · ArcGIS Pro · ArcPy · File geodatabases · EPSG:2932
 
 I migrated six road infrastructure layers while preserving **all 1,000 original GlobalID and Asset Tab ID pairs**. The central challenge was matching edited features back to their original records even when the incoming geodatabase assigned them different GlobalIDs.
