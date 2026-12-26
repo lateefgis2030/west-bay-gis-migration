@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
+<title>Final asset inventory by migration action</title>
+<rect width="1100" height="260" rx="16" fill="#102d41"/>
+<g font-family="Arial,sans-serif" fill="white">
+<text x="52" y="50" fill="#8ce1cc" font-size="18" letter-spacing="3">DOHA, QATAR   /   ROAD INFRASTRUCTURE</text>
+<text x="52" y="108" font-size="40" font-weight="bold">1,100 assets after migration</text>
+<path d="M55 155h540" stroke="#46d4b4" stroke-width="27"/>
+<path d="M595 155h360" stroke="#8fbfee" stroke-width="27"/>
+<path d="M955 155h90" stroke="#ffc472" stroke-width="27"/>
+<g font-size="23"><text x="55" y="214">600 updated</text><text x="595" y="214">400 unchanged</text><text x="1045" y="214" text-anchor="end">100 new</text></g></g></svg>
